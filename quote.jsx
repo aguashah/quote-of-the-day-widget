@@ -1,5 +1,5 @@
 // QUOTE//DAY — daily quote widget for Übersicht
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/quote-of-the-day-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/quote-of-the-day-widget).
 // Backend: ~/Library/Application Support/STUDYTERM/standalone/bin/quote.py · pool: …/standalone/data/quotes.json (300) · yours: …/data/quotes-user.json
 //
 //   A new quote every night at midnight (weighted random, no repeats for 150 days).
