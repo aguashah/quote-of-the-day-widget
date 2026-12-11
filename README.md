@@ -1,5 +1,7 @@
 # “ QUOTE//DAY — a quote a day
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=quote)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 A new quote every night at midnight, drawn from a built-in pool of **300**: 200 Bible verses (KJV, public domain) and 100 quotes from Stoics, athletes, writers and leaders. Rate them and the draw adapts; add your own and they join the pool.
